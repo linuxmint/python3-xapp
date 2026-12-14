@@ -1,0 +1,72 @@
+# Lithuanian translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2025-11-11 13:45+0000\n"
+"PO-Revision-Date: 2026-12-03 17:34+0000\n"
+"Last-Translator: Moo <hazap@hotmail.com>\n"
+"Language-Team: Lithuanian <lt@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+
+#: xapp/widgets/ListEditor.py:161
+msgid "Move up"
+msgstr "Pakelti"
+
+#: xapp/widgets/ListEditor.py:167
+msgid "Move down"
+msgstr "Nuleisti"
+
+#: xapp/widgets/ListEditor.py:231
+msgid "Cancel"
+msgstr "Atsisakyti"
+
+#: xapp/widgets/ListEditor.py:234
+msgid "Save"
+msgstr "Įrašyti"
+
+#: xapp/widgets/ListEditor.py:354
+msgid "Add"
+msgstr "Pridėti"
+
+#: xapp/widgets/ListEditor.py:362
+msgid "Remove"
+msgstr "Šalinti"
+
+#: xapp/widgets/ListEditor.py:369
+msgid "Edit"
+msgstr "Taisyti"
+
+#: xapp/widgets/ListEditor.py:377
+msgid "Remove all"
+msgstr "Šalinti visus"
+
+#: xapp/widgets/ListEditor.py:486
+#, python-format
+msgid "'%s' is already in the list."
+msgstr "„%s“ jau yra sąraše."
+
+#: xapp/widgets/ListEditor.py:571
+msgid "Remove?"
+msgstr "Šalinti?"
+
+#: xapp/widgets/ListEditor.py:573
+#, python-format
+msgid "Are you sure you want to remove '%s'?"
+msgstr "Ar tikrai norite pašalinti „%s“?"
+
+#: xapp/widgets/ListEditor.py:626
+msgid "Remove all?"
+msgstr "Šalinti visus?"
+
+#: xapp/widgets/ListEditor.py:628
+msgid "This will remove all items from the list."
+msgstr "Tai pašalins visus elementus iš sąrašo."
