@@ -17,7 +17,7 @@ def get_current_desktop():
 
     session = os.getenv("XDG_CURRENT_DESKTOP", SESSION_UNKNOWN)
 
-    for name in (SESSION_CINNAMON, SESSION_MATE, SESSION_XFCE, SESSION_KDE):
+    for name in (SESSION_CINNAMON, SESSION_MATE, SESSION_XFCE, SESSION_KDE, SESSION_GNOME):
         if session.lower() == name.lower():
             return name
 
