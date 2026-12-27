@@ -115,7 +115,7 @@ def get_file_monitor():
 
 # This class is not meant to be used directly - it is only a backend for the
 # settings widgets to enable them to bind attributes to gsettings keys. To use
-# the gesttings backend, simply add the "GSettings" prefix to the beginning
+# the gsettings backend, simply add the "GSettings" prefix to the beginning
 # of the widget class name. The arguments of the backended class will be
 # (label, schema, key, any additional widget-specific args and keyword args).
 # (Note: this only works for classes that are gsettings compatible.)
@@ -126,7 +126,7 @@ def get_file_monitor():
 #
 # bind_dir - (Gio.SettingsBindFlags) flags to define the binding direction or
 #            None if you don't want the setting bound (for example if the
-#            setting effects multiple attributes)
+#            setting affects multiple attributes)
 # bind_prop - (string) the attribute in the widget that will be bound to the
 #             setting. This property may be omitted if bind_dir is None
 # bind_object - (optional) the object to which to bind to (only needed if the
